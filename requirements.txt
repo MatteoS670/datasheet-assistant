@@ -1,0 +1,33 @@
+# Python 3.12. Direct dependencies, pinned to the versions the project was
+# built and evaluated with. requirements-lock.txt pins every transitive
+# dependency too (pip freeze), for an exact reproduction.
+
+# PDF parsing
+docling==2.151.1         # new framework: layout + table structure + OCR
+docling-core==2.108.0
+pypdf==7.1.1             # naive baseline (used by PyPDFLoader)
+
+# RAG orchestration
+langchain==1.5.2
+langchain-core==1.8.4
+langchain-community==0.4.2
+langchain-text-splitters==1.1.3
+langchain-chroma==1.1.0
+langchain-huggingface==1.2.3
+langchain-ollama==1.1.0
+chromadb==1.5.9
+ollama==0.6.3
+
+# Embeddings
+sentence-transformers==6.3.0
+transformers==5.24.0
+torch==2.15.0
+
+# UI and utilities
+streamlit==1.67.0
+python-dotenv==1.2.4
+pandas==3.1.1
+truststore==0.10.5       # use the OS certificate store (antivirus HTTPS scanning)
+
+# Tests
+pytest==9.2.0

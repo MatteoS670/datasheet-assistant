@@ -1,0 +1,276 @@
+[
+  {
+    "id": "d01", "split": "dev", "component": "ADS1115", "type": "table",
+    "question": "What is the absolute maximum power-supply voltage (VDD to GND) of the ADS1115?",
+    "answer": "7 V maximum (minimum -0.3 V), from the Absolute Maximum Ratings table.",
+    "expected_keywords": ["absolute maximum", "power-supply voltage"],
+    "source": "5.1 Absolute Maximum Ratings", "verified": true
+  },
+  {
+    "id": "d02", "split": "dev", "component": "ADS1115", "type": "table",
+    "question": "What is the recommended power supply voltage range of the ADS1115?",
+    "answer": "2 V to 5.5 V (Recommended Operating Conditions).",
+    "expected_keywords": ["recommended operating conditions", "power supply (vdd to gnd)"],
+    "source": "5.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "d03", "split": "dev", "component": "TMP102", "type": "table",
+    "question": "What is the I2C address of the TMP102 when the ADD0 pin is connected to ground?",
+    "answer": "1001000 in binary (0x48).",
+    "expected_keywords": ["1001000", "ground"],
+    "source": "Table 6-4. Address Pin and Target Addresses", "verified": true
+  },
+  {
+    "id": "d04", "split": "dev", "component": "LM317", "type": "table",
+    "question": "What is the typical reference voltage of the LM317?",
+    "answer": "1.25 V typical (1.2 V min to 1.3 V max over the full line/load/power range).",
+    "expected_keywords": ["reference voltage", "1.25"],
+    "source": "6.6 Electrical Characteristics", "verified": true
+  },
+  {
+    "id": "d05", "split": "dev", "component": "INA219", "type": "text",
+    "question": "Does the INA219 have a timeout on its I2C/SMBus interface, and how long is it?",
+    "answer": "Yes, a 28 ms timeout (35 ms max): the interface resets if SCL or SDA stays low for more than 28 ms.",
+    "expected_keywords": ["28-ms timeout"],
+    "source": "8.5.5 Serial interface text / 7.5 Electrical Characteristics", "verified": true
+  },
+
+  {
+    "id": "t01", "split": "test", "component": "NE555", "type": "table",
+    "question": "What is the absolute maximum supply voltage VCC of the NE555?",
+    "answer": "18 V (Absolute Maximum Ratings).",
+    "expected_keywords": ["absolute maximum", "supply voltage", "18"],
+    "source": "5.1 Absolute Maximum Ratings", "verified": true
+  },
+  {
+    "id": "t02", "split": "test", "component": "NE555", "type": "table",
+    "question": "What supply voltage range is recommended for normal operation of the NE555?",
+    "answer": "4.5 V to 16 V for the NA555/NE555/SA555 (the SE555 goes up to 18 V).",
+    "expected_keywords": ["recommended operating", "4.5", "16"],
+    "source": "5.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t03", "split": "test", "component": "NE555", "type": "table",
+    "question": "What is the supply current of the NE555 with the output low, no load, at VCC = 5 V?",
+    "answer": "3 mA typical, 6 mA maximum.",
+    "expected_keywords": ["output low, no load", "supply current"],
+    "source": "5.5 Electrical Characteristics (continued)", "verified": true
+  },
+  {
+    "id": "t04", "split": "test", "component": "NE555", "type": "table",
+    "question": "What is the maximum output current recommended for the NE555 in normal operation?",
+    "answer": "±200 mA (Recommended Operating Conditions); the absolute maximum rating is ±225 mA.",
+    "expected_keywords": ["recommended operating", "output current", "200"],
+    "source": "5.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t05", "split": "test", "component": "LM317", "type": "table",
+    "question": "What output voltage range can the LM317 be adjusted to, according to its recommended operating conditions?",
+    "answer": "1.25 V to 37 V.",
+    "expected_keywords": ["recommended operating", "output voltage", "37"],
+    "source": "6.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t06", "split": "test", "component": "LM317", "type": "table",
+    "question": "What is the adjustment pin current of the LM317?",
+    "answer": "50 µA typical, 100 µA maximum (over the full operating temperature range).",
+    "expected_keywords": ["adjustment pin current", "100"],
+    "source": "6.6 Electrical Characteristics", "verified": true
+  },
+  {
+    "id": "t07", "split": "test", "component": "LM317", "type": "table",
+    "question": "What minimum load current does the LM317 need when VIN - VOUT = 40 V?",
+    "answer": "3.5 mA typical, 10 mA maximum.",
+    "expected_keywords": ["minimum load current", "3.5"],
+    "source": "6.6 Electrical Characteristics", "verified": true
+  },
+  {
+    "id": "t08", "split": "test", "component": "UA78", "type": "table",
+    "question": "What input voltage range is recommended for the uA7805 regulator?",
+    "answer": "7 V to 25 V.",
+    "expected_keywords": ["recommended operating", "7805", "25"],
+    "source": "7.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t09", "split": "test", "component": "UA78", "type": "table",
+    "question": "What is the typical dropout voltage of the uA7805 at an output current of 1 A?",
+    "answer": "2 V typical (IO = 1 A, TJ = 25 °C).",
+    "expected_keywords": ["dropout voltage", "4.2"],
+    "source": "7.5 Electrical Characteristics - uA7805", "verified": true
+  },
+  {
+    "id": "t10", "split": "test", "component": "UA78", "type": "table",
+    "question": "What is the output voltage tolerance of the uA7805 at 25 °C?",
+    "answer": "4.8 V minimum, 5 V typical, 5.2 V maximum (4.75 V to 5.25 V from 0 to 125 °C).",
+    "expected_keywords": ["output voltage", "4.8", "5.2"],
+    "source": "7.5 Electrical Characteristics - uA7805", "verified": true
+  },
+  {
+    "id": "t11", "split": "test", "component": "UA78", "type": "table",
+    "question": "What is the absolute maximum input voltage of the uA7805?",
+    "answer": "35 V (40 V applies only to the uA7824C).",
+    "expected_keywords": ["absolute maximum", "input voltage", "35"],
+    "source": "7.1 Absolute Maximum Ratings", "verified": true
+  },
+  {
+    "id": "t12", "split": "test", "component": "LM358", "type": "table",
+    "question": "What is the recommended supply voltage range of the standard LM358 (not the LM358B)?",
+    "answer": "3 V to 30 V (the LM358B/LM358BA go up to 36 V).",
+    "expected_keywords": ["recommended operating", "3", "30"],
+    "source": "5.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t13", "split": "test", "component": "LM358", "type": "table",
+    "question": "What is the absolute maximum supply voltage of the LM358?",
+    "answer": "±16 V or 32 V single supply (LM358B/BA: ±20 V or 40 V).",
+    "expected_keywords": ["absolute maximum", "32"],
+    "source": "5.1 Absolute Maximum Ratings", "verified": true
+  },
+  {
+    "id": "t14", "split": "test", "component": "LM358", "type": "table",
+    "question": "What is the operating ambient temperature range of the LM358 (non-B version)?",
+    "answer": "0 °C to 70 °C (LM358B/BA: -40 °C to 85 °C).",
+    "expected_keywords": ["operating ambient temperature", "70"],
+    "source": "5.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t15", "split": "test", "component": "INA219", "type": "table",
+    "question": "What is the absolute maximum supply voltage VS of the INA219?",
+    "answer": "6 V.",
+    "expected_keywords": ["absolute maximum", "supply voltage", "6"],
+    "source": "7.1 Absolute Maximum Ratings", "verified": true
+  },
+  {
+    "id": "t16", "split": "test", "component": "INA219", "type": "table",
+    "question": "What bus voltage range can the INA219 measure when BRNG = 1, and when BRNG = 0?",
+    "answer": "0 to 32 V with BRNG = 1, 0 to 16 V with BRNG = 0.",
+    "expected_keywords": ["bus voltage", "brng"],
+    "source": "7.5 Electrical Characteristics", "verified": true
+  },
+  {
+    "id": "t17", "split": "test", "component": "INA219", "type": "table",
+    "question": "What is the I2C slave address of the INA219 when both A1 and A0 are connected to GND?",
+    "answer": "1000000 in binary (0x40).",
+    "expected_keywords": ["1000000"],
+    "source": "Table 1. INA219 Address Pins and Slave Addresses", "verified": true
+  },
+  {
+    "id": "t18", "split": "test", "component": "INA219", "type": "table",
+    "question": "What is the power-on reset value of the INA219 configuration register?",
+    "answer": "0x399F (00111001 10011111).",
+    "expected_keywords": ["399f"],
+    "source": "Table 2. Summary of Register Set", "verified": true
+  },
+  {
+    "id": "t19", "split": "test", "component": "ADS1115", "type": "table",
+    "question": "What is the I2C target address of the ADS1115 when the ADDR pin is connected to VDD?",
+    "answer": "1001001 in binary (0x49).",
+    "expected_keywords": ["1001001"],
+    "source": "Table 7-2. ADDR Pin Connection and Corresponding Target Address", "verified": true
+  },
+  {
+    "id": "t20", "split": "test", "component": "ADS1115", "type": "table",
+    "question": "What is the operating supply current of the ADS1115 at 25 °C?",
+    "answer": "150 µA typical, 200 µA maximum at 25 °C (300 µA max over temperature).",
+    "expected_keywords": ["supply current", "150"],
+    "source": "5.5 Electrical Characteristics (continued)", "verified": true
+  },
+  {
+    "id": "t21", "split": "test", "component": "TMP102", "type": "table",
+    "question": "What is the recommended supply voltage range of the TMP102?",
+    "answer": "1.4 V to 3.6 V (3.3 V nominal).",
+    "expected_keywords": ["recommended operating", "1.4", "3.6"],
+    "source": "5.3 Recommended Operating Conditions", "verified": true
+  },
+  {
+    "id": "t22", "split": "test", "component": "TMP102", "type": "table",
+    "question": "What is the default conversion rate of the TMP102?",
+    "answer": "4 conversions per second (CR1 = 1, CR0 = 0).",
+    "expected_keywords": ["cr1 = 1, cr0 = 0"],
+    "source": "5.5 Electrical Characteristics", "verified": true
+  },
+  {
+    "id": "t23", "split": "test", "component": "SN74HC74", "type": "table",
+    "question": "What is the propagation delay from CLK to Q of the SN74HC74 at VCC = 4.5 V and 25 °C?",
+    "answer": "20 ns typical, 35 ns maximum.",
+    "expected_keywords": ["propagation delay", "35"],
+    "source": "6.9 Switching Characteristics - 74", "verified": true
+  },
+  {
+    "id": "t24", "split": "test", "component": "SN74LS00", "type": "table",
+    "question": "What is the low-to-high propagation delay tPLH of the SN74LS00?",
+    "answer": "9 ns typical, 15 ns maximum (VCC = 5 V, RL = 2 kΩ, CL = 15 pF).",
+    "expected_keywords": ["tplh", "15 pf", "9"],
+    "source": "6.9 Switching Characteristics: SNx4LS00", "verified": true
+  },
+  {
+    "id": "t25", "split": "test", "component": "SN74LS00", "type": "table",
+    "question": "What is the absolute maximum input voltage of the SN74LS00?",
+    "answer": "7 V (5.5 V applies to the SNx400 and SNx4S00 versions).",
+    "expected_keywords": ["absolute maximum", "input voltage"],
+    "source": "6.1 Absolute Maximum Ratings", "verified": true
+  },
+  {
+    "id": "t26", "split": "test", "component": "SN5476", "type": "table",
+    "question": "What is the maximum clock frequency fmax of the SN5476/SN7476?",
+    "answer": "15 MHz minimum, 20 MHz typical.",
+    "expected_keywords": ["fmax", "20"],
+    "source": "'76 switching characteristics (scanned page)", "verified": true
+  },
+  {
+    "id": "t27", "split": "test", "component": "TMP102", "type": "text",
+    "question": "How much current does the TMP102 typically draw in shutdown mode?",
+    "answer": "Typically less than 0.15 µA (0.35 µA max with the serial bus inactive).",
+    "expected_keywords": ["shutdown", "0.15"],
+    "source": "6.4.3 Shutdown Mode (SD)", "verified": true
+  },
+  {
+    "id": "t28", "split": "test", "component": "TMP102", "type": "text",
+    "question": "In one-shot mode, how long does a single TMP102 conversion take and how many conversions per second are possible?",
+    "answer": "About 10 ms per conversion; 80 or more conversions per second are possible.",
+    "expected_keywords": ["one-shot", "80"],
+    "source": "6.4.4 One-Shot/Conversion Ready (OS)", "verified": true
+  },
+  {
+    "id": "t29", "split": "test", "component": "ADS1115", "type": "text",
+    "question": "How can the ADS1115 be reset through the I2C bus?",
+    "answer": "With an I2C general call (address 0000000b) followed by the reset command 06h.",
+    "expected_keywords": ["general call", "06h"],
+    "source": "7.5.1.2 I2C General Call", "verified": true
+  },
+  {
+    "id": "t30", "split": "test", "component": "LM358", "type": "text",
+    "question": "What is the unity-gain bandwidth of the LM358B?",
+    "answer": "1.2 MHz (B and BA versions).",
+    "expected_keywords": ["unity-gain bandwidth", "1.2"],
+    "source": "1 Features", "verified": true
+  },
+  {
+    "id": "t31", "split": "test", "component": "UA78", "type": "text",
+    "question": "Does the uA7805 need an output capacitor to be stable?",
+    "answer": "No, the output capacitor is not needed for stability.",
+    "expected_keywords": ["output capacitor not needed"],
+    "source": "1 Features", "verified": true
+  },
+  {
+    "id": "t32", "split": "test", "component": "SN74HC74", "type": "text",
+    "question": "What is the operating voltage range of the SN74HC74?",
+    "answer": "2 V to 6 V.",
+    "expected_keywords": ["operating voltage range", "2 v to 6 v"],
+    "source": "1 Features", "verified": true
+  },
+  {
+    "id": "t33", "split": "test", "component": "LM317", "type": "unanswerable",
+    "question": "What is the I2C address of the LM317?",
+    "answer": "Not found: the LM317 is a linear regulator and has no I2C interface.",
+    "expected_keywords": [],
+    "source": "-", "verified": true
+  },
+  {
+    "id": "t34", "split": "test", "component": "-", "type": "unanswerable",
+    "question": "What is the default I2C address of the BME280 sensor?",
+    "answer": "Not found: the BME280 datasheet is not in the database.",
+    "expected_keywords": [],
+    "source": "-", "verified": true
+  }
+]

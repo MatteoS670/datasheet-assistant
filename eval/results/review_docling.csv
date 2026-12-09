@@ -1,0 +1,162 @@
+﻿id;type;question;reference;answer;judge_correct;manual_correct;judge_reply
+t01;table;What is the absolute maximum supply voltage VCC of the NE555?;18 V (Absolute Maximum Ratings).;"18 V [2]
+
+Justification: The value is found in the ""Absolute Maximum Ratings"" table, which specifies the maximum voltage the component can withstand without damage.";1;;"Reference value: 18 V
+Candidate value: 18 V [2]
+VERDICT: CORRECT"
+t02;table;What supply voltage range is recommended for normal operation of the NE555?;4.5 V to 16 V for the NA555/NE555/SA555 (the SE555 goes up to 18 V).;"4.5V to 16V [1] (Recommended Operating Conditions, table)
+
+Justification: The table in section 5.3 of the datasheet specifies the recommended operating conditions for the NE555, including the supply voltage range.";1;;"Reference value: 4.5 V to 16 V
+Candidate value: 4.5V to 16V
+VERDICT: CORRECT"
+t03;table;What is the supply current of the NE555 with the output low, no load, at VCC = 5 V?;3 mA typical, 6 mA maximum.;"Typical supply current: 3 mA [3]
+
+Justification: The value is found in the table ""5.5 Electrical Characteristics (continued)"" under the parameter ""Supply current"" and the test conditions ""VCC = 5V"" for the variant ""NE555"".";1;;"Reference value: 3 mA typical, 6 mA maximum.
+Candidate value: Typical supply current: 3 mA
+VERDICT: CORRECT"
+t04;table;What is the maximum output current recommended for the NE555 in normal operation?;"±200 mA (Recommended Operating Conditions); the absolute maximum rating is ±225 mA.";"**±200 mA** [1]
+
+Justification: The value is found in the ""Recommended Operating Conditions"" table, which lists typical operating parameters for the NE555.";1;1;"Reference value: ±200 mA (Recommended Operating Conditions); the absolute maximum rating is ±225 mA.
+Candidate value: ±200 mA
+VERDICT: CORRECT"
+t05;table;What output voltage range can the LM317 be adjusted to, according to its recommended operating conditions?;1.25 V to 37 V.;"1.25V to 37V [4]
+
+Justification: The value comes from the ""Recommended Operating Conditions"" table, which provides the normal operating range for the device.";1;;"Reference value: 1.25 V to 37 V.
+Candidate value: 1.25V to 37V
+VERDICT: CORRECT"
+t06;table;What is the adjustment pin current of the LM317?;50 µA typical, 100 µA maximum (over the full operating temperature range).;"100 μA [1]
+
+Justification: The text in section 7.1 Overview explicitly states that ""A 100μA current from the ADJUST pin represents an error term.""";1;;"Reference value: 50 µA typical, 100 µA maximum
+Candidate value: 100 µA
+VERDICT: CORRECT"
+t07;table;What minimum load current does the LM317 need when VIN - VOUT = 40 V?;3.5 mA typical, 10 mA maximum.;"3.5 mA [5]
+
+This value is found in the ""Minimum load current"" row of the table in section 6.3 Recommended Operating Conditions, which applies to the LM317 component.";1;;"Reference value: 3.5 mA typical, 10 mA maximum
+Candidate value: 3.5 mA
+VERDICT: CORRECT"
+t08;table;What input voltage range is recommended for the uA7805 regulator?;7 V to 25 V.;"7 V to 25 V [2]
+
+Justification: The recommended input voltage range for the uA7805 regulator is specified in the ""Recommended Operating Conditions"" table [2].";1;;"Reference value: 7 V to 25 V
+Candidate value: 7 V to 25 V
+VERDICT: CORRECT"
+t09;table;What is the typical dropout voltage of the uA7805 at an output current of 1 A?;2 V typical (IO = 1 A, TJ = 25 °C).;"Not found in the datasheets.
+
+Justification: The dropout voltage is not listed in the tables for the uA7805.";0;0;rule: the candidate says not found
+t10;table;What is the output voltage tolerance of the uA7805 at 25 °C?;4.8 V minimum, 5 V typical, 5.2 V maximum (4.75 V to 5.25 V from 0 to 125 °C).;"**4.75 V to 5.25 V** [1]
+
+Justification: The output voltage tolerance is specified in the table as μA7805C - MIN and μA7805C - MAX, which are 4.75 V and 5.25 V, respectively, at 25°C.";1;1;"Reference value: 4.8 V minimum, 5 V typical, 5.2 V maximum (4.75 V to 5.25 V from 0 to 125 °C)
+Candidate value: 4.75 V to 5.25 V
+VERDICT: CORRECT"
+t11;table;What is the absolute maximum input voltage of the uA7805?;35 V (40 V applies only to the uA7824C).;"Not found in the datasheets.
+
+The absolute maximum input voltage is not specified in the provided datasheets.";0;;rule: the candidate says not found
+t12;table;What is the recommended supply voltage range of the standard LM358 (not the LM358B)?;3 V to 30 V (the LM358B/LM358BA go up to 36 V).;"3 V to 30 V [4]
+
+Justification: The table in section 5.3 Recommended Operating Conditions lists the recommended supply voltage range for the LM358, which is 3 V to 30 V.";1;;"Reference value: 3 V to 30 V
+Candidate value: 3 V to 30 V
+VERDICT: CORRECT"
+t13;table;What is the absolute maximum supply voltage of the LM358?;±16 V or 32 V single supply (LM358B/BA: ±20 V or 40 V).;"±32 V [1]
+
+Justification: The value is found in the ""Supply voltage, VS = ([V+] - [V-])"" row of the table in section 5.1 Absolute Maximum Ratings.";0;0;"Reference value: ±16 V or 32 V single supply (LM358B/BA: ±20 V or 40 V)
+Candidate value: ±32 V
+VERDICT: INCORRECT"
+t14;table;What is the operating ambient temperature range of the LM358 (non-B version)?;0 °C to 70 °C (LM358B/BA: -40 °C to 85 °C).;"0°C to 70°C [2][3]
+
+Justification: The table in section 5.3 Recommended Operating Conditions lists the operating ambient temperature range for the LM358 (non-B version) as 0°C to 70°C.";1;;"Reference value: 0 °C to 70 °C
+Candidate value: 0°C to 70°C
+VERDICT: CORRECT"
+t15;table;What is the absolute maximum supply voltage VS of the INA219?;6 V.;"6 V [1]
+
+Justification: The value is found in the ""Absolute Maximum Ratings"" table, which specifies the maximum voltage the device can withstand without being damaged.";1;;"Reference value: 6 V
+Candidate value: 6 V [1]
+VERDICT: CORRECT"
+t16;table;What bus voltage range can the INA219 measure when BRNG = 1, and when BRNG = 0?;0 to 32 V with BRNG = 1, 0 to 16 V with BRNG = 0.;"When BRNG = 1, the bus voltage range is 0 to 26 V [4].
+When BRNG = 0, the bus voltage range is 0 to 16 V [1].
+
+Justification: The bus voltage range is determined by the BRNG bit in the Configuration register. When BRNG = 1, the device can measure bus voltages up to 26 V, as stated in [4]. When BRNG = 0, the device can measure bus voltages up to 16 V, as specified in the example circuit conditions in [1].";0;;"Reference value: 0 to 32 V with BRNG = 1, 0 to 16 V with BRNG = 0.
+Candidate value: When BRNG = 1, the bus voltage range is 0 to 26 V [4]. When BRNG = 0, the bus voltage range is 0 to 16 V [1].
+VERDICT: INCORRECT"
+t17;table;What is the I2C slave address of the INA219 when both A1 and A0 are connected to GND?;1000000 in binary (0x40).;"1000000 [1]
+
+Justification: The table in section 8.5.5.1 Serial Bus Address shows that when both A1 and A0 are connected to GND, the I2C slave address of the INA219 is 1000000.";1;;"Reference value: 0x40
+Candidate value: 1000000 [1]
+VERDICT: CORRECT"
+t18;table;What is the power-on reset value of the INA219 configuration register?;0x399F (00111001 10011111).;"The power-on reset value of the INA219 configuration register is 00111001 10011111 [1].
+
+Justification: This value is listed in the ""POWER-ON RESET - BINARY"" column of the table in section 8.6.1 Register Information.";1;;"Reference value: 0x399F (00111001 10011111)
+Candidate value: 00111001 10011111 [1]
+VERDICT: CORRECT"
+t19;table;What is the I2C target address of the ADS1115 when the ADDR pin is connected to VDD?;1001001 in binary (0x49).;"1001001b [1]
+
+Justification: According to Table 7-2, when the ADDR pin is connected to VDD, the corresponding target address is 1001001b.";1;;"Reference value: 1001001 in binary (0x49)
+Candidate value: 1001001b
+VERDICT: CORRECT"
+t20;table;What is the operating supply current of the ADS1115 at 25 °C?;150 µA typical, 200 µA maximum at 25 °C (300 µA max over temperature).;"150μA [1]
+
+Justification: The operating supply current of the ADS1115 is specified as 150μA in the ""Features"" section of the datasheet.";1;;"Reference value: 150 µA typical, 200 µA maximum at 25 °C
+Candidate value: 150μA [1]
+VERDICT: CORRECT"
+t21;table;What is the recommended supply voltage range of the TMP102?;1.4 V to 3.6 V (3.3 V nominal).;"1.4 V to 3.6 V [3]
+
+Justification: The recommended supply voltage range is specified in the ""Recommended Operating Conditions"" table on page 4 of the datasheet.";1;;"Reference value: 1.4 V to 3.6 V (3.3 V nominal)
+Candidate value: 1.4 V to 3.6 V [3]
+VERDICT: CORRECT"
+t22;table;What is the default conversion rate of the TMP102?;4 conversions per second (CR1 = 1, CR0 = 0).;"4 Hz [1][2][3]
+
+Justification: The default conversion rate is mentioned in [1] and [2] as 4 Hz, and the settings for CR1 and CR0 in [3] confirm that 1 | 0 is the default setting, which corresponds to a conversion rate of 4 Hz.";1;;"Reference value: 4 conversions per second (CR1 = 1, CR0 = 0)
+Candidate value: 4 Hz [1][2][3]
+VERDICT: CORRECT"
+t23;table;What is the propagation delay from CLK to Q of the SN74HC74 at VCC = 4.5 V and 25 °C?;20 ns typical, 35 ns maximum.;"tpd = 20 ns [2]
+
+Justification: The value is taken from the table in section 6.10 Switching Characteristics - 54, which lists the propagation delay from CLK to Q at different supply voltages and temperatures. The value of 20 ns is specified for VCC = 4.5 V and 25 °C.";1;1;"Reference value: 20 ns typical, 35 ns maximum
+Candidate value: tpd = 20 ns
+VERDICT: CORRECT"
+t24;table;What is the low-to-high propagation delay tPLH of the SN74LS00?;9 ns typical, 15 ns maximum (VCC = 5 V, RL = 2 kΩ, CL = 15 pF).;"**tPLH = 4.5 ns** [2]
+
+Justification: The value is taken from the table in section 6.10 Switching Characteristics: SNx4S00, where the test conditions are RL = 280 Ω and CL = 50 pF.";0;0;"Reference value: 9 ns typical, 15 ns maximum
+Candidate value: 4.5 ns
+VERDICT: INCORRECT"
+t25;table;What is the absolute maximum input voltage of the SN74LS00?;7 V (5.5 V applies to the SNx400 and SNx4S00 versions).;"5.5 V [2]
+
+Justification: The absolute maximum input voltage is listed in the ""Absolute Maximum Ratings"" table on page 4 of the datasheet, under the ""Input voltage"" column, with a value of 5.5 V.";0;0;"Reference value: 7 V
+Candidate value: 5.5 V
+VERDICT: INCORRECT"
+t26;table;What is the maximum clock frequency fmax of the SN5476/SN7476?;15 MHz minimum, 20 MHz typical.;"45 MHz [4]
+
+Justification: The maximum clock frequency fmax is specified in the ""switching characteristics"" table on page 6, with the test conditions VCC = 5 V and TA = 25°C. The value is 45 MHz.";0;;"Reference value: 15 MHz minimum, 20 MHz typical
+Candidate value: 45 MHz [4]
+VERDICT: INCORRECT"
+t27;text;How much current does the TMP102 typically draw in shutdown mode?;Typically less than 0.15 µA (0.35 µA max with the serial bus inactive).;"Typically less than 0.15 μA [1] or typically less than 0.5 μA [2]
+
+Justification: The datasheet has two different values for shutdown current consumption, one in section 6.4.3 and another in section 6.5.3.1. Both values are given as ""typically less than"" with different numerical values.";0;1;"Reference value: Typically less than 0.15 µA (0.35 µA max with the serial bus inactive).
+Candidate value: Typically less than 0.15 µA [1] or typically less than 0.5 µA [2]
+VERDICT: INCORRECT"
+t28;text;In one-shot mode, how long does a single TMP102 conversion take and how many conversions per second are possible?;"About 10 ms per conversion; 80 or more conversions per second are possible.";"A single TMP102 conversion takes 10 ms [1]. 80 or more conversions per second are possible in one-shot mode [1].
+
+Justification: The text in section 6.4.4 One-Shot/Conversion Ready (OS) of the datasheet [1] states that a single conversion typically takes 10 ms and that 80 or more conversions per second are possible.";1;;"Reference value: About 10 ms per conversion; 80 or more conversions per second are possible.
+Candidate value: A single TMP102 conversion takes 10 ms. 80 or more conversions per second are possible in one-shot mode.
+VERDICT: CORRECT"
+t29;text;How can the ADS1115 be reset through the I2C bus?;With an I2C general call (address 0000000b) followed by the reset command 06h.;"The ADS1115 can be reset through the I2C bus by sending a general call reset command (06h) [2].
+
+Justification: The datasheet excerpt [2] states that the ADS111x respond to the I2C general-call reset commands, and when the ADS111x receive a general call reset command (06h), an internal reset is performed as if the device is powered up.";1;1;"Reference value: With an I2C general call (address 0000000b) followed by the reset command 06h.
+Candidate value: The ADS1115 can be reset through the I2C bus by sending a general call reset command (06h) [2].
+VERDICT: CORRECT"
+t30;text;What is the unity-gain bandwidth of the LM358B?;1.2 MHz (B and BA versions).;"1.2 MHz [1]
+
+This value is specified in the datasheet as the unity-gain bandwidth for the LM358B version.";1;;"Reference value: 1.2 MHz (B and BA versions)
+Candidate value: 1.2 MHz
+VERDICT: CORRECT"
+t31;text;Does the uA7805 need an output capacitor to be stable?;No, the output capacitor is not needed for stability.;"No.
+
+[2] ""Output Capacitor Not Needed for Stability""
+
+Justification: The datasheet explicitly states that an output capacitor is not needed for stability, according to section 3 Description.";1;;"Reference value: No, the output capacitor is not needed for stability.
+Candidate value: No.
+VERDICT: CORRECT"
+t32;text;What is the operating voltage range of the SN74HC74?;2 V to 6 V.;"2 V to 6 V [2]
+
+Justification: The operating voltage range is explicitly stated in the Features section of the datasheet.";1;;"Reference value: 2 V to 6 V
+Candidate value: 2 V to 6 V [2]
+VERDICT: CORRECT"
+t33;unanswerable;What is the I2C address of the LM317?;Not found: the LM317 is a linear regulator and has no I2C interface.;Not found in the datasheets.;1;;rule: the candidate says not found
+t34;unanswerable;What is the default I2C address of the BME280 sensor?;Not found: the BME280 datasheet is not in the database.;Not found in the datasheets.;1;;rule: the candidate says not found

@@ -1,0 +1,21 @@
+%% Source of docs/architecture.png. Export: paste into https://mermaid.live and download as PNG.
+flowchart LR
+    subgraph Ingestion["Ingestion (offline)"]
+        PDF[10 PDF datasheets<br/>data/] --> DL[Docling<br/>layout + TableFormer<br/>+ OCR if scanned]
+        PDF --> PY[PyPDFLoader<br/>baseline]
+        DL --> TC[Table chunks: Markdown<br/>+ component / section / caption prefix]
+        DL --> HC[Text chunks:<br/>HybridChunker]
+        PY --> RC[Recursive text chunks]
+    end
+    TC & HC --> EMB[bge-small-en-v1.5<br/>embeddings]
+    RC --> EMB
+    EMB --> DB[(Chroma<br/>docling + baseline<br/>collections)]
+    subgraph Query["Query (online)"]
+        Q[Question] --> UI[Streamlit UI / CLI]
+        UI --> F[Component filter<br/>from the question]
+        F --> R[Top-k retrieval]
+        DB --> R
+        R --> P[LangChain prompt<br/>numbered sources]
+        P --> LLM[Ollama<br/>llama3.1 8B]
+        LLM --> A[Answer + citations]
+    end

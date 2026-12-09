@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "t01",
+    "component": "NE555",
+    "type": "table",
+    "question": "What is the absolute maximum supply voltage VCC of the NE555?",
+    "reference": "18 V (Absolute Maximum Ratings).",
+    "answer": "18 V [5]\n\nThis is the absolute maximum supply voltage VCC, which is a stress limit that may cause permanent device damage.",
+    "hit": true,
+    "hit_rank": 5,
+    "reciprocal_rank": 0.2,
+    "correct": true,
+    "retrieval_s": 0.026,
+    "generation_s": 135.25,
+    "total_s": 135.28,
+    "retrieved": [
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      }
+    ],
+    "judge_reply": "Reference value: 18 V\nCandidate value: 18 V [5]\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t02",
+    "component": "NE555",
+    "type": "table",
+    "question": "What supply voltage range is recommended for normal operation of the NE555?",
+    "reference": "4.5 V to 16 V for the NA555/NE555/SA555 (the SE555 goes up to 18 V).",
+    "answer": "4.5V to 16V [5]\n\nJustification: The datasheet excerpt [5] specifies the recommended supply voltage range for normal operation of the NE555.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": true,
+    "retrieval_s": 0.376,
+    "generation_s": 89.39,
+    "total_s": 89.77,
+    "retrieved": [
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 18,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 3,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 4.5 V to 16 V\nCandidate value: 4.5V to 16V\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t03",
+    "component": "NE555",
+    "type": "table",
+    "question": "What is the supply current of the NE555 with the output low, no load, at VCC = 5 V?",
+    "reference": "3 mA typical, 6 mA maximum.",
+    "answer": "3 mA [2]\n\nJustification: The value is found in the \"Output low, no load, VCC = 5V\" row of the table on page 6 of the datasheet.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.034,
+    "generation_s": 148.62,
+    "total_s": 148.65,
+    "retrieved": [
+      {
+        "component": "NE555",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 3 mA typical, 6 mA maximum.\nCandidate value: 3 mA [2]\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t04",
+    "component": "NE555",
+    "type": "table",
+    "question": "What is the maximum output current recommended for the NE555 in normal operation?",
+    "reference": "±200 mA (Recommended Operating Conditions); the absolute maximum rating is ±225 mA.",
+    "answer": "Not found in the datasheets.\n\nJustification: The datasheet excerpts provided do not specify the maximum output current for the NE555 in normal operation. They do provide the absolute maximum output current (±225 mA) in the Absolute Maximum Ratings section, but this is a stress limit, not a recommended operating condition.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": false,
+    "retrieval_s": 0.067,
+    "generation_s": 92.67,
+    "total_s": 92.74,
+    "retrieved": [
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "NE555",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "rule: the candidate says not found"
+  },
+  {
+    "id": "t05",
+    "component": "LM317",
+    "type": "table",
+    "question": "What output voltage range can the LM317 be adjusted to, according to its recommended operating conditions?",
+    "reference": "1.25 V to 37 V.",
+    "answer": "1.25V to 37V [1]\n\nJustification: The datasheet excerpt [1] states that the LM317 is an adjustable three-pin, positive-voltage regulator capable of supplying more than 1.5A over an output voltage range of 1.25V to 37V.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": true,
+    "retrieval_s": 0.044,
+    "generation_s": 88.96,
+    "total_s": 89.0,
+    "retrieved": [
+      {
+        "component": "LM317",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 23,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 13,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 2,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 1.25 V to 37 V\nCandidate value: 1.25V to 37V\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t06",
+    "component": "LM317",
+    "type": "table",
+    "question": "What is the adjustment pin current of the LM317?",
+    "reference": "50 µA typical, 100 µA maximum (over the full operating temperature range).",
+    "answer": "100μA [1]\n\nJustification: The text explicitly states that \"A 100μA current from the ADJUST pin represents an error term.\"",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": true,
+    "retrieval_s": 0.066,
+    "generation_s": 104.62,
+    "total_s": 104.69,
+    "retrieved": [
+      {
+        "component": "LM317",
+        "page": 13,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 22,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 18,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 21,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 50 µA typical, 100 µA maximum\nCandidate value: 100µA\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t07",
+    "component": "LM317",
+    "type": "table",
+    "question": "What minimum load current does the LM317 need when VIN - VOUT = 40 V?",
+    "reference": "3.5 mA typical, 10 mA maximum.",
+    "answer": "3.5 mA [1]\n\nJustification: The datasheet excerpt [1] states \"Minimum load current (VIN − VOUT) = 40V Over full operating temperature range 3.5 10 mA\".",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.104,
+    "generation_s": 160.23,
+    "total_s": 160.33,
+    "retrieved": [
+      {
+        "component": "LM317",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM317",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 16,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 17,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 9,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 3.5 mA typical, 10 mA maximum\nCandidate value: 3.5 mA\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t08",
+    "component": "UA78",
+    "type": "table",
+    "question": "What input voltage range is recommended for the uA7805 regulator?",
+    "reference": "7 V to 25 V.",
+    "answer": "7 V to 20 V [1]\n\nJustification: The recommended input voltage range is specified in the \"Recommended Operating Conditions\" section of the datasheet, which is page 10 of the ua78.pdf document. The value is 7 V to 20 V.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": false,
+    "retrieval_s": 0.092,
+    "generation_s": 146.2,
+    "total_s": 146.29,
+    "retrieved": [
+      {
+        "component": "UA78",
+        "page": 11,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 7 V to 25 V\nCandidate value: 7 V to 20 V\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t09",
+    "component": "UA78",
+    "type": "table",
+    "question": "What is the typical dropout voltage of the uA7805 at an output current of 1 A?",
+    "reference": "2 V typical (IO = 1 A, TJ = 25 °C).",
+    "answer": "2 V [1]\n\nJustification: The typical dropout voltage of the uA7805 at an output current of 1 A is specified as 2 V in the Electrical Characteristics table on page 5 of the datasheet.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.089,
+    "generation_s": 137.89,
+    "total_s": 137.98,
+    "retrieved": [
+      {
+        "component": "UA78",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "UA78",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "UA78",
+        "page": 9,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 2 V typical (IO = 1 A, TJ = 25 °C)\nCandidate value: 2 V\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t10",
+    "component": "UA78",
+    "type": "table",
+    "question": "What is the output voltage tolerance of the uA7805 at 25 °C?",
+    "reference": "4.8 V minimum, 5 V typical, 5.2 V maximum (4.75 V to 5.25 V from 0 to 125 °C).",
+    "answer": "**±0.2 V** [1]\n\nJustification: The output voltage tolerance is specified as 5.25 - 4.75 = ±0.2 V in the \"Electrical Characteristics — uA7805\" table.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": false,
+    "retrieval_s": 0.103,
+    "generation_s": 135.95,
+    "total_s": 136.05,
+    "retrieved": [
+      {
+        "component": "UA78",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "UA78",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 10,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 9,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 4.75 V to 5.25 V\nCandidate value: ±0.2 V\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t11",
+    "component": "UA78",
+    "type": "table",
+    "question": "What is the absolute maximum input voltage of the uA7805?",
+    "reference": "35 V (40 V applies only to the uA7824C).",
+    "answer": "Not found in the datasheets.\n\nJustification: The datasheets do not specify the absolute maximum input voltage for the uA7805.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": false,
+    "retrieval_s": 0.049,
+    "generation_s": 108.39,
+    "total_s": 108.44,
+    "retrieved": [
+      {
+        "component": "UA78",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 7,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 11,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "rule: the candidate says not found"
+  },
+  {
+    "id": "t12",
+    "component": "LM358",
+    "type": "table",
+    "question": "What is the recommended supply voltage range of the standard LM358 (not the LM358B)?",
+    "reference": "3 V to 30 V (the LM358B/LM358BA go up to 36 V).",
+    "answer": "MIN / TYP / MAX / UNIT\nVS Supply voltage, VS= ([V+] – [V–])\nLM358, LM358A 3 30 V\n\n[2]",
+    "hit": true,
+    "hit_rank": 2,
+    "reciprocal_rank": 0.5,
+    "correct": true,
+    "retrieval_s": 0.096,
+    "generation_s": 151.99,
+    "total_s": 152.09,
+    "retrieved": [
+      {
+        "component": "LM358",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM358",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 22,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 3 V to 30 V\nCandidate value: LM358, LM358A 3 30 V\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t13",
+    "component": "LM358",
+    "type": "table",
+    "question": "What is the absolute maximum supply voltage of the LM358?",
+    "reference": "±16 V or 32 V single supply (LM358B/BA: ±20 V or 40 V).",
+    "answer": "±20 or 40 V [1]\n\nJustification: The value is found in the \"Absolute Maximum Ratings\" table, which specifies the maximum voltage the component can withstand without damage.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": false,
+    "retrieval_s": 0.057,
+    "generation_s": 147.63,
+    "total_s": 147.69,
+    "retrieved": [
+      {
+        "component": "LM358",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM358",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 7,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: ±16 V or 32 V single supply (LM358B/BA: ±20 V or 40 V)\nCandidate value: ±20 or 40 V\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t14",
+    "component": "LM358",
+    "type": "table",
+    "question": "What is the operating ambient temperature range of the LM358 (non-B version)?",
+    "reference": "0 °C to 70 °C (LM358B/BA: -40 °C to 85 °C).",
+    "answer": "MIN 0 °C, MAX 70 °C [1]\n\nJustification: The table in excerpt [1] lists the operating ambient temperature range for the LM358 (non-B version) as 0 to 70 °C.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.061,
+    "generation_s": 161.59,
+    "total_s": 161.66,
+    "retrieved": [
+      {
+        "component": "LM358",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM358",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM358",
+        "page": 20,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 17,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 16,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 0 °C to 70 °C\nCandidate value: MIN 0 °C, MAX 70 °C [1]\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t15",
+    "component": "INA219",
+    "type": "table",
+    "question": "What is the absolute maximum supply voltage VS of the INA219?",
+    "reference": "6 V.",
+    "answer": "26 V [1]\n\nJustification: The text states that the device can accurately measure signals on common-mode voltages beyond its power supply voltage, VS, and that the voltage applied to the VS power supply terminal can be 5 V, whereas the load power-supply voltage being monitored (the common-mode voltage) can be as high as 26 V.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": false,
+    "retrieval_s": 0.078,
+    "generation_s": 123.73,
+    "total_s": 123.81,
+    "retrieved": [
+      {
+        "component": "INA219",
+        "page": 27,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 11,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 6 V\nCandidate value: 26 V\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t16",
+    "component": "INA219",
+    "type": "table",
+    "question": "What bus voltage range can the INA219 measure when BRNG = 1, and when BRNG = 0?",
+    "reference": "0 to 32 V with BRNG = 1, 0 to 16 V with BRNG = 0.",
+    "answer": "| BRNG | MIN | TYP | MAX | UNIT |\n| --- | --- | --- | --- | --- |\n| 1 | 0 | 32 | 0 | V |\n| 0 | 0 | 16 | 0 | V |\n\n[1][2]\n\nThe INA219 can measure a bus voltage range of 0 to 32 V when BRNG = 1, and 0 to 16 V when BRNG = 0.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.064,
+    "generation_s": 132.98,
+    "total_s": 133.04,
+    "retrieved": [
+      {
+        "component": "INA219",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "INA219",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 26,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 23,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 0 to 32 V with BRNG = 1, 0 to 16 V with BRNG = 0.\nCandidate value: | BRNG | MIN | TYP | MAX | UNIT |\n| --- | --- | --- | --- | --- |\n| 1 | 0 | 32 | 0 | V |\n| 0 | 0 | 16 | 0 | V |\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t17",
+    "component": "INA219",
+    "type": "table",
+    "question": "What is the I2C slave address of the INA219 when both A1 and A0 are connected to GND?",
+    "reference": "1000000 in binary (0x40).",
+    "answer": "1000000 [1]\n\nJustification: According to Table 1, when both A1 and A0 are connected to GND, the I2C slave address of the INA219 is 1000000.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.099,
+    "generation_s": 132.86,
+    "total_s": 132.96,
+    "retrieved": [
+      {
+        "component": "INA219",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "INA219",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 16,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 3,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 0x40\nCandidate value: 1000000 [1]\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t18",
+    "component": "INA219",
+    "type": "table",
+    "question": "What is the power-on reset value of the INA219 configuration register?",
+    "reference": "0x399F (00111001 10011111).",
+    "answer": "399Fh [1]\n\nThis is the power-on reset value of the INA219 configuration register, as specified in the Register Details section of the datasheet.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.08,
+    "generation_s": 101.09,
+    "total_s": 101.17,
+    "retrieved": [
+      {
+        "component": "INA219",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "INA219",
+        "page": 18,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "INA219",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 17,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 13,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 0x399F (00111001 10011111)\nCandidate value: 399Fh [1]\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t19",
+    "component": "ADS1115",
+    "type": "table",
+    "question": "What is the I2C target address of the ADS1115 when the ADDR pin is connected to VDD?",
+    "reference": "1001001 in binary (0x49).",
+    "answer": "1001001b [1]\n\nThis value is found in Table 7-2, which lists the I2C target addresses corresponding to different connections of the ADDR pin. The row for \"VDD\" lists the binary address as 1001001b.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.114,
+    "generation_s": 129.37,
+    "total_s": 129.48,
+    "retrieved": [
+      {
+        "component": "ADS1115",
+        "page": 20,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "ADS1115",
+        "page": 31,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 3,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 31,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 32,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 1001001 in binary (0x49)\nCandidate value: 1001001b\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t20",
+    "component": "ADS1115",
+    "type": "table",
+    "question": "What is the operating supply current of the ADS1115 at 25 °C?",
+    "reference": "150 µA typical, 200 µA maximum at 25 °C (300 µA max over temperature).",
+    "answer": "150 μA [1]\n\nJustification: The datasheet states that the ADS1115 has \"Low current consumption: 150μA (continuous-conversion mode)\" on page 1.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": true,
+    "retrieval_s": 0.047,
+    "generation_s": 110.3,
+    "total_s": 110.34,
+    "retrieved": [
+      {
+        "component": "ADS1115",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 28,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 150 µA typical, 200 µA maximum at 25 °C\nCandidate value: 150 μA\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t21",
+    "component": "TMP102",
+    "type": "table",
+    "question": "What is the recommended supply voltage range of the TMP102?",
+    "reference": "1.4 V to 3.6 V (3.3 V nominal).",
+    "answer": "1.4 V to 3.6 V [1]\n\nThis value is found in the \"Power Supply Recommendations\" section of the datasheet, which specifies the recommended operating conditions for the device.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": true,
+    "retrieval_s": 0.065,
+    "generation_s": 96.41,
+    "total_s": 96.48,
+    "retrieved": [
+      {
+        "component": "TMP102",
+        "page": 21,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 24,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 1.4 V to 3.6 V (3.3 V nominal)\nCandidate value: 1.4 V to 3.6 V\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t22",
+    "component": "TMP102",
+    "type": "table",
+    "question": "What is the default conversion rate of the TMP102?",
+    "reference": "4 conversions per second (CR1 = 1, CR0 = 0).",
+    "answer": "4 Hz [3]\n\nThe default conversion rate is listed in Table 6-5 as 4 Hz, with CR1 = 1 and CR0 = 0.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": true,
+    "retrieval_s": 0.057,
+    "generation_s": 103.96,
+    "total_s": 104.02,
+    "retrieved": [
+      {
+        "component": "TMP102",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 10,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 4 conversions per second (CR1 = 1, CR0 = 0)\nCandidate value: 4 conversions per second (CR1 = 1, CR0 = 0)\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t23",
+    "component": "SN74HC74",
+    "type": "table",
+    "question": "What is the propagation delay from CLK to Q of the SN74HC74 at VCC = 4.5 V and 25 °C?",
+    "reference": "20 ns typical, 35 ns maximum.",
+    "answer": "tpd = 46 ns [1]\n\nJustification: The propagation delay from CLK to Q is given in the table on page 7 of the datasheet, under the heading \"tpd Propagation delay\". The value for VCC = 4.5 V and 25 °C is 46 ns.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": false,
+    "retrieval_s": 0.105,
+    "generation_s": 146.93,
+    "total_s": 147.03,
+    "retrieved": [
+      {
+        "component": "SN74HC74",
+        "page": 7,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "SN74HC74",
+        "page": 7,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74HC74",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "SN74HC74",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74HC74",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 20 ns typical, 35 ns maximum.\nCandidate value: tpd = 46 ns\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t24",
+    "component": "SN74LS00",
+    "type": "table",
+    "question": "What is the low-to-high propagation delay tPLH of the SN74LS00?",
+    "reference": "9 ns typical, 15 ns maximum (VCC = 5 V, RL = 2 kΩ, CL = 15 pF).",
+    "answer": "tPLH = 10 ns [3]\n\nJustification: The value is found in the table on page 9 of the datasheet, under the \"Propagation Delay Times\" section, for the SN74LS00 variant.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": false,
+    "retrieval_s": 0.066,
+    "generation_s": 110.58,
+    "total_s": 110.65,
+    "retrieved": [
+      {
+        "component": "SN74LS00",
+        "page": 2,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 9,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 9,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 9,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 2,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 9 ns typical, 15 ns maximum\nCandidate value: 10 ns\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t25",
+    "component": "SN74LS00",
+    "type": "table",
+    "question": "What is the absolute maximum input voltage of the SN74LS00?",
+    "reference": "7 V (5.5 V applies to the SNx400 and SNx4S00 versions).",
+    "answer": "7 V [1]\n\nJustification: The absolute maximum input voltage of the SN74LS00 is specified as 7 V in the \"Absolute Maximum Ratings\" table on page 4 of the datasheet.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.204,
+    "generation_s": 120.08,
+    "total_s": 120.28,
+    "retrieved": [
+      {
+        "component": "SN74LS00",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "SN74LS00",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 7,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 10,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74LS00",
+        "page": 13,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 7 V\nCandidate value: 7 V\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t26",
+    "component": "SN5476",
+    "type": "table",
+    "question": "What is the maximum clock frequency fmax of the SN5476/SN7476?",
+    "reference": "15 MHz minimum, 20 MHz typical.",
+    "answer": "Not found in the datasheets.\n\nJustification: The datasheet does not provide information on the maximum clock frequency of the SN5476/SN7476.",
+    "hit": false,
+    "hit_rank": null,
+    "reciprocal_rank": 0.0,
+    "correct": false,
+    "retrieval_s": 0.065,
+    "generation_s": 93.81,
+    "total_s": 93.88,
+    "retrieved": [
+      {
+        "component": "SN5476",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN5476",
+        "page": 3,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN5476",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN5476",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN5476",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "rule: the candidate says not found"
+  },
+  {
+    "id": "t27",
+    "component": "TMP102",
+    "type": "text",
+    "question": "How much current does the TMP102 typically draw in shutdown mode?",
+    "reference": "Typically less than 0.15 µA (0.35 µA max with the serial bus inactive).",
+    "answer": "0.5 μA [3][5]\n\nJustification: The datasheet states that the shutdown mode reduces current consumption to typically less than 0.5 μA in [3], and also shows a graph in [5] with a value of 0.5 μA for the 1.4V supply.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": false,
+    "retrieval_s": 0.059,
+    "generation_s": 127.38,
+    "total_s": 127.44,
+    "retrieved": [
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 17,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 7,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: Typically less than 0.15 µA (0.35 µA max with the serial bus inactive).\nCandidate value: 0.5 μA\nVERDICT: INCORRECT"
+  },
+  {
+    "id": "t28",
+    "component": "TMP102",
+    "type": "text",
+    "question": "In one-shot mode, how long does a single TMP102 conversion take and how many conversions per second are possible?",
+    "reference": "About 10 ms per conversion; 80 or more conversions per second are possible.",
+    "answer": "A single TMP102 conversion takes 10 ms [1]. In One-Shot Mode, 80 or more conversions per second are possible [2].\n\nJustification: The text in [1] states that the TMP102 device makes a conversion and then powers down to wait for the appropriate delay set by CR1 and CR0, and that a single conversion typically takes 10 ms. The text in [2] states that a single conversion typically takes 10 ms and a read can take place in less than 20 μs, and that when using One-Shot Mode, 80 or more conversions per second are possible.",
+    "hit": true,
+    "hit_rank": 2,
+    "reciprocal_rank": 0.5,
+    "correct": true,
+    "retrieval_s": 0.069,
+    "generation_s": 112.94,
+    "total_s": 113.01,
+    "retrieved": [
+      {
+        "component": "TMP102",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "TMP102",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "TMP102",
+        "page": 12,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: About 10 ms per conversion; 80 or more conversions per second are possible.\nCandidate value: A single TMP102 conversion takes 10 ms [1]. In One-Shot Mode, 80 or more conversions per second are possible [2].\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t29",
+    "component": "ADS1115",
+    "type": "text",
+    "question": "How can the ADS1115 be reset through the I2C bus?",
+    "reference": "With an I2C general call (address 0000000b) followed by the reset command 06h.",
+    "answer": "The ADS1115 can be reset through the I2C bus by sending the address byte 00000110b (06h) [4].\n\nJustification: This is stated in the datasheet excerpt [4] as the command to reset the internal registers and enter a power-down state.",
+    "hit": true,
+    "hit_rank": 4,
+    "reciprocal_rank": 0.25,
+    "correct": true,
+    "retrieval_s": 0.058,
+    "generation_s": 104.37,
+    "total_s": 104.43,
+    "retrieved": [
+      {
+        "component": "ADS1115",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 17,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 20,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "ADS1115",
+        "page": 31,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: With an I2C general call (address 0000000b) followed by the reset command 06h.\nCandidate value: The ADS1115 can be reset through the I2C bus by sending the address byte 00000110b (06h).\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t30",
+    "component": "LM358",
+    "type": "text",
+    "question": "What is the unity-gain bandwidth of the LM358B?",
+    "reference": "1.2 MHz (B and BA versions).",
+    "answer": "1.2 MHz [1]\n\nJustification: The datasheet excerpt [1] states that the LM358 devices have a 1.2-MHz unity-gain bandwidth for the B Version, which includes the LM358B.",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.067,
+    "generation_s": 124.68,
+    "total_s": 124.75,
+    "retrieved": [
+      {
+        "component": "LM358",
+        "page": 26,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM358",
+        "page": 31,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "LM358",
+        "page": 24,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM358",
+        "page": 17,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 1.2 MHz (B and BA versions)\nCandidate value: 1.2 MHz\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t31",
+    "component": "UA78",
+    "type": "text",
+    "question": "Does the uA7805 need an output capacitor to be stable?",
+    "reference": "No, the output capacitor is not needed for stability.",
+    "answer": "No, the uA7805 does not need an output capacitor for stability [5].\n\nJustification: The excerpt [5] states \"Output Capacitor Not Needed for Stability\" for the µA78xx, which includes the uA7805.",
+    "hit": true,
+    "hit_rank": 4,
+    "reciprocal_rank": 0.25,
+    "correct": true,
+    "retrieval_s": 0.063,
+    "generation_s": 110.89,
+    "total_s": 110.96,
+    "retrieved": [
+      {
+        "component": "UA78",
+        "page": 14,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 15,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 11,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "UA78",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "UA78",
+        "page": 12,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: No, the output capacitor is not needed for stability.\nCandidate value: No, the uA7805 does not need an output capacitor for stability [5].\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t32",
+    "component": "SN74HC74",
+    "type": "text",
+    "question": "What is the operating voltage range of the SN74HC74?",
+    "reference": "2 V to 6 V.",
+    "answer": "2 V to 6 V [1]\n\nJustification: The datasheet excerpt [1] explicitly states that the SN74HC74 has a \"Wide operating voltage range: 2 V to 6 V\".",
+    "hit": true,
+    "hit_rank": 1,
+    "reciprocal_rank": 1.0,
+    "correct": true,
+    "retrieval_s": 0.513,
+    "generation_s": 151.47,
+    "total_s": 151.99,
+    "retrieved": [
+      {
+        "component": "SN74HC74",
+        "page": 1,
+        "chunk_type": "text",
+        "section": "",
+        "hit": true
+      },
+      {
+        "component": "SN74HC74",
+        "page": 5,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74HC74",
+        "page": 6,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74HC74",
+        "page": 8,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "SN74HC74",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "Reference value: 2 V to 6 V\nCandidate value: 2 V to 6 V [1]\nVERDICT: CORRECT"
+  },
+  {
+    "id": "t33",
+    "component": "LM317",
+    "type": "unanswerable",
+    "question": "What is the I2C address of the LM317?",
+    "reference": "Not found: the LM317 is a linear regulator and has no I2C interface.",
+    "answer": "Not found in the datasheets.",
+    "hit": null,
+    "hit_rank": null,
+    "reciprocal_rank": null,
+    "correct": true,
+    "retrieval_s": 0.051,
+    "generation_s": 73.23,
+    "total_s": 73.28,
+    "retrieved": [
+      {
+        "component": "LM317",
+        "page": 4,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 21,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 29,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 3,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "LM317",
+        "page": 29,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "rule: the candidate says not found"
+  },
+  {
+    "id": "t34",
+    "component": "-",
+    "type": "unanswerable",
+    "question": "What is the default I2C address of the BME280 sensor?",
+    "reference": "Not found: the BME280 datasheet is not in the database.",
+    "answer": "Not found in the datasheets.",
+    "hit": null,
+    "hit_rank": null,
+    "reciprocal_rank": null,
+    "correct": true,
+    "retrieval_s": 0.048,
+    "generation_s": 80.77,
+    "total_s": 80.81,
+    "retrieved": [
+      {
+        "component": "INA219",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 3,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 19,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "ADS1115",
+        "page": 32,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      },
+      {
+        "component": "INA219",
+        "page": 13,
+        "chunk_type": "text",
+        "section": "",
+        "hit": false
+      }
+    ],
+    "judge_reply": "rule: the candidate says not found"
+  }
+]
