@@ -1,0 +1,25 @@
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+chroma_db/
+# Docling cache: the gzipped JSON (cache/*.json.gz) and the Markdown previews
+# are committed so that reviewers can skip the slow PDF conversion.
+cache/*.json
+# eval/results/ IS committed: the results, review sheets and manual verdicts
+# are the evidence behind EVALUATION.md.
+# Local tooling and personal notes
+.claude/
+GUIDE.md
+# Arduino IDE files that live in the same folder (not part of the project)
+arduino-cli.yaml
+recent-sketches.json
+recentworkspace.json
+settings.json
+globalStorage/
+localization-cache/
+logs/
+plugin-storage/
+workspace-storage/
+video_script.md
